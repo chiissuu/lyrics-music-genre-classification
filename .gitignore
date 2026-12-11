@@ -1,0 +1,25 @@
+# Notas de trabajo y copias de seguridad, no se suben
+contexto/
+.backups/
+
+# Datos, modelos y salidas que genera el notebook
+*.csv
+*.joblib
+*.keras
+*.npy
+*.npz
+modelo_*/
+checkpoints_*/
+transformer_generos.py
+embeddings_frases.py
+
+# Python y Jupyter
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
