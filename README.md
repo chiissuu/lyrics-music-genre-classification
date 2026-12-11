@@ -1,6 +1,7 @@
 # Género musical a partir de la letra con NLP
 
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+[![Kaggle](https://img.shields.io/badge/Kaggle-notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/chiissuu/proj-jesus-leon-romero-atienza)
 
 Clasificación del género musical de una canción utilizando **solo su letra**, con procesamiento del lenguaje natural (NLP). Es el proyecto final de la asignatura de Inteligencia Artificial (curso 2026-2027), con seis géneros: Dance, Heavy Metal, Hip Hop, Indie, Pop y Rock.
 
@@ -44,6 +45,8 @@ Las conclusiones principales son cuatro:
 - La etiqueta es el género del **artista**, no de la canción, lo que limita lo que puede aprender cualquier modelo.
 
 ## Ejecutar
+
+Puedes ver el notebook ejecutado o copiarlo y ejecutarlo directamente en [Kaggle](https://www.kaggle.com/code/chiissuu/proj-jesus-leon-romero-atienza), con **Copy & Edit**.
 
 El notebook está pensado para Kaggle con **GPU T4 ×2 e Internet**, que se utiliza para descargar el dataset de Hugging Face y los modelos preentrenados. Los datos **no se incluyen** en el repositorio: el notebook los descarga de una versión fija del dataset.
 
